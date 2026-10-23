@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 120" role="img" aria-labelledby="title desc">
   <title id="title">All Trade Commercial</title>
-  <desc id="desc">All Trade Commercial logo featuring a connected service network</desc>
-  <!-- The mark represents multiple trade partners and properties coordinated through one hub. -->
+  <desc id="desc">All Trade Commercial logo</desc>
   <g transform="translate(0 10)">
     <rect width="100" height="100" rx="20" fill="#0B2545"/>
     <path d="M34 39h32M34 39 50 69M66 39 50 69" fill="none" stroke="#F2762E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
