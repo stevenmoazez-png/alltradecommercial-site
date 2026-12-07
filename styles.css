@@ -597,3 +597,48 @@ h1, h2, .hero h1, .page-hero h1, .section-head h2, .cta-band h2 { font-family: v
 .brand .word { line-height: 1.1; }
 .brand .word b { display: block; font-size: 20px; letter-spacing: 0.06em; font-weight: 800; color: #111; }
 .brand .word span { display: block; font-size: 11px; letter-spacing: 0.4em; font-weight: 700; color: #6a6a6a; text-transform: uppercase; }
+
+/* ---------- Facility-maintenance repositioning (Dec 2026) ---------- */
+/* hero */
+.hero.photo h1 { font-size: clamp(38px, 6.2vw, 70px); max-width: 940px; margin: 0 auto; }
+.hero.photo .kicker { letter-spacing: 0.2em; }
+.hero.photo .strip { justify-content: center; gap: 22px 44px; text-align: left; }
+
+/* dark "self-performing" band */
+section.block.dark { background: var(--navy); color: #fff; }
+section.block.dark .section-head .kicker { color: #bdbdbd; }
+section.block.dark .section-head h2 { color: #fff; }
+section.block.dark .section-head p { color: #d6d6d6; }
+section.block.dark .why h3 { color: #fff; }
+section.block.dark .why p { color: #c9c9c9; }
+section.block.dark .why .tick { background: #fff; color: #111; }
+
+/* service cards */
+.card.svc { display: flex; flex-direction: column; }
+.card.svc p { flex: 1; }
+.card.svc.dark { background: var(--navy); border-color: var(--navy); }
+.card.svc.dark h3, .card.svc.dark .more { color: #fff; }
+.card.svc.dark p { color: #cfcfcf; }
+.center-head p { margin-left: auto; margin-right: auto; }
+
+/* state tiles */
+.states { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; }
+.states .state {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--navy);
+  border-radius: var(--radius);
+  padding: 26px 18px;
+  text-align: center;
+}
+.states .state b { display: block; font-family: var(--serif); font-size: 23px; color: var(--navy); }
+.states .state span { display: block; margin-top: 6px; color: var(--slate); font-size: 13.5px; }
+@media (max-width: 900px) { .states { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 680px) { .states { grid-template-columns: 1fr 1fr; } }
+
+/* services page */
+section.block.chipbar { padding: 34px 0 0; }
+section.block.rows { padding-top: 10px; }
+a.chip { text-decoration: none; font-size: 14.5px; padding: 8px 16px; }
+a.chip:hover { border-color: var(--navy); }
+.svc-row { scroll-margin-top: 96px; }
