@@ -622,16 +622,16 @@ section.block.dark .why .tick { background: #fff; color: #111; }
 .center-head p { margin-left: auto; margin-right: auto; }
 
 /* state tiles */
-.states { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; }
+.states { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
 .states .state {
   background: var(--white);
   border: 1px solid var(--line);
   border-top: 4px solid var(--navy);
   border-radius: var(--radius);
-  padding: 26px 18px;
+  padding: 26px 12px;
   text-align: center;
 }
-.states .state b { display: block; font-family: var(--serif); font-size: 23px; color: var(--navy); }
+.states .state b { display: block; font-family: var(--serif); font-size: 21px; color: var(--navy); }
 .states .state span { display: block; margin-top: 6px; color: var(--slate); font-size: 13.5px; }
 @media (max-width: 900px) { .states { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 680px) { .states { grid-template-columns: 1fr 1fr; } }
